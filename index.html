@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebration Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card" id="mainCard">
+        <h1 id="greeting">Welcome!</h1>
+        <p id="instruction">Please enter your name below:</p>
+        <div class="input-group" id="inputGroup">
+            <input type="text" id="nameInput" placeholder="Your Name" />
+            <button id="submitBtn">Celebrate!</button>
+        </div>
+        <p id="message" class="hidden"></p>
+    </div>
+
+    <!-- Include canvas-confetti library for the celebration blast -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
